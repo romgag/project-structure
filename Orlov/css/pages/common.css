@@ -1,0 +1,23 @@
+.wrapper {
+  overflow: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+
+  font-family: sans-serif;
+  line-height: 1;
+
+  background-color: var(--white);
+}
+
+/* ---------------------- */
+
+.main {
+  flex: 1 1 auto;
+}
+
+[class*='__container'] {
+  max-width: 1222px;
+  margin: 0 auto;
+}
